@@ -1,0 +1,47 @@
+.social-links{
+display:none;
+}
+
+.sidebar-form .form-box h3 img {
+display:none;
+}
+
+.col-md-8 .image {
+text-align:left;
+}
+
+.col-md-12 .logo {
+border-bottom: 1px solid #202020;
+padding-bottom: 20px;
+}
+
+.col-md-12 .logo  img{
+max-height:90px;
+}
+
+.col-md-8 .image img {
+max-height:500px;
+}
+
+.white-paper-page .col-md-8 h2 {
+font-family: "Inter", sans-serif;
+text-transform: none !important;
+font-size: 28px;
+}
+
+.col-md-8 .details p,
+.col-md-8 .details ul,
+.col-md-8 .details li {
+    font-size: 16px;
+}
+
+.col-md-8 .details strong,
+.col-md-8 .details h2,
+.col-md-8 .details h3,
+.col-md-8 .details h4 {
+
+}
+
+.sidebar-form .form-box p {
+font-weight:bold;
+}

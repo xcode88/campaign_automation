@@ -1,0 +1,1 @@
+Put your landing-page PDFs in this folder, then run step1_extract.py

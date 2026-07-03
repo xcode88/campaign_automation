@@ -1,0 +1,13 @@
+config.py
+output/
+pdfs/*.pdf
+default_styles_local.css
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.deploy_backups/
+.deploy_tmp/
+logs/
+campaign_automation*.zip
